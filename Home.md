@@ -11,7 +11,6 @@ First implementation should provide these features:
   * [AngularJS](https://angularjs.org)
   * [generator-gulp-angular](https://github.com/Swiip/generator-gulp-angular)
   * [CoffeeScript](http://coffeescript.org/)
-morph from one to the other. It implements Material Design's Delightful Details transitions. 
   
 ##To consider
 
@@ -21,6 +20,7 @@ morph from one to the other. It implements Material Design's Delightful Details 
   * [Angular Material Kitchen Sink (Another)](http://flowersinthesand.github.io/material/#/kitchen-sink)
   * [Angular Material Icons ng-md-icons](https://klarsys.github.io/angular-material-icons/)
     * Use [SVG-Morpheus](https://github.com/alexk111/SVG-Morpheus). JavaScript library enabling SVG icons to 
+morph from one to the other. It implements Material Design's Delightful Details transitions. 
 
 ### How-To
   * [Creating Angular Material Navigation Menu](http://brilliantbritz.com/2015/06/17/creating-your-own-angular-material-right-navigation-menu/)
