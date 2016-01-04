@@ -11,7 +11,9 @@ First implementation should provide these features:
   * [AngularJS](https://angularjs.org)
   * [generator-gulp-angular](https://github.com/Swiip/generator-gulp-angular)
   * [CoffeeScript](http://coffeescript.org/)
-  
+  * [UI Bootstrap](http://angular-ui.github.io/bootstrap/) Bootstrap components written in pure AngularJS by the AngularUI Team
+  * [AngularUI Router](https://github.com/angular-ui/ui-router) The de-facto solution to flexible routing with nested views
+
 ##To consider
 
 ### Technologies
